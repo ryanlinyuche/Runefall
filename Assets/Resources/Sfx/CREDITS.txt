@@ -1,0 +1,4 @@
+﻿Sound effects (all CC0 / public domain, no attribution required):
+- rpg-audio/, impact-sounds/, sci-fi-sounds/  by Kenney (www.kenney.nl), CC0
+- swishes/  Swishes Sound Pack by artisticdude (opengameart.org/content/swishes-sound-pack), CC0
+Played by Assets/Scripts/Audio/Sfx.cs, which looks clips up by name prefix.

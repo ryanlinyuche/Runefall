@@ -1,0 +1,510 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2400000001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2400000002}
+  - component: {fileID: 2400000003}
+  m_Layer: 0
+  m_Name: RuneStones
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2400000002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2400000001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2400000112}
+  - {fileID: 2400000212}
+  - {fileID: 2400000312}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2400000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2400000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d4f2a6c1e3b4d5f9a7c0e2b4d6f8a42, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  totalStones: 3
+--- !u!1 &2400000111
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2400000112}
+  - component: {fileID: 2400000113}
+  - component: {fileID: 2400000114}
+  m_Layer: 0
+  m_Name: Sentinel Stone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2400000112
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2400000111}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalPosition: {x: 0, y: -101.15, z: 22}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2400000131}
+  m_Father: {fileID: 2400000002}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+--- !u!65 &2400000113
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2400000111}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.9, y: 7.24, z: 1.2}
+  m_Center: {x: 0, y: 3.62, z: 0}
+--- !u!114 &2400000114
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2400000111}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d4f2a6c1e3b4d5f9a7c0e2b4d6f8a41, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: Sentinel Stone
+  startsOnLanding: 1
+  particleShader: {fileID: 4800000, guid: 0406db5a14f94604a8c57ccfbc9f3b46, type: 3}
+  goblinPrefab: {fileID: 1400000006, guid: da1b45e2ca7440ba92d5e2566e6ac4f9, type: 3}
+  rockDudePrefab: {fileID: 2200000006, guid: 8d4f2a6c1e3b4d5f9a7c0e2b4d6f8a33, type: 3}
+  magePrefab: {fileID: 2300000006, guid: 8d4f2a6c1e3b4d5f9a7c0e2b4d6f8a3b, type: 3}
+  waves:
+  - goblins: 10
+    rockDudes: 1
+    mages: 0
+    mageBoss: 0
+    elfBoss: 0
+    bombers: 2
+  - goblins: 13
+    rockDudes: 2
+    mages: 1
+    mageBoss: 0
+    elfBoss: 0
+    bombers: 3
+  - goblins: 15
+    rockDudes: 3
+    mages: 2
+    mageBoss: 0
+    elfBoss: 0
+    bombers: 4
+--- !u!1001 &2400000130
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2400000112}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 9e5a1c3d7b2f4e6a8c0d2e4f6a8b1e01, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e5a1c3d7b2f4e6a8c0d2e4f6a8b1e01, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e5a1c3d7b2f4e6a8c0d2e4f6a8b1e01, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e5a1c3d7b2f4e6a8c0d2e4f6a8b1e01, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e5a1c3d7b2f4e6a8c0d2e4f6a8b1e01, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e5a1c3d7b2f4e6a8c0d2e4f6a8b1e01, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e5a1c3d7b2f4e6a8c0d2e4f6a8b1e01, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e5a1c3d7b2f4e6a8c0d2e4f6a8b1e01, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e5a1c3d7b2f4e6a8c0d2e4f6a8b1e01, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e5a1c3d7b2f4e6a8c0d2e4f6a8b1e01, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9e5a1c3d7b2f4e6a8c0d2e4f6a8b1e01, type: 3}
+      propertyPath: m_Name
+      value: Sentinel Stone Model
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9e5a1c3d7b2f4e6a8c0d2e4f6a8b1e01, type: 3}
+--- !u!4 &2400000131 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 9e5a1c3d7b2f4e6a8c0d2e4f6a8b1e01, type: 3}
+  m_PrefabInstance: {fileID: 2400000130}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2400000211
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2400000212}
+  - component: {fileID: 2400000213}
+  - component: {fileID: 2400000214}
+  m_Layer: 0
+  m_Name: Gatekeeper Stone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2400000212
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2400000211}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.5, z: 0, w: 0.8660254}
+  m_LocalPosition: {x: 19.05, y: -101.15, z: -11}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2400000231}
+  m_Father: {fileID: 2400000002}
+  m_LocalEulerAnglesHint: {x: 0, y: -60, z: 0}
+--- !u!65 &2400000213
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2400000211}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.77, y: 6.26, z: 1.42}
+  m_Center: {x: 0, y: 3.13, z: 0}
+--- !u!114 &2400000214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2400000211}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d4f2a6c1e3b4d5f9a7c0e2b4d6f8a41, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: Gatekeeper Stone
+  particleShader: {fileID: 4800000, guid: 0406db5a14f94604a8c57ccfbc9f3b46, type: 3}
+  goblinPrefab: {fileID: 1400000006, guid: da1b45e2ca7440ba92d5e2566e6ac4f9, type: 3}
+  rockDudePrefab: {fileID: 2200000006, guid: 8d4f2a6c1e3b4d5f9a7c0e2b4d6f8a33, type: 3}
+  magePrefab: {fileID: 2300000006, guid: 8d4f2a6c1e3b4d5f9a7c0e2b4d6f8a3b, type: 3}
+  waves:
+  - goblins: 17
+    rockDudes: 3
+    mages: 2
+    mageBoss: 0
+    elfBoss: 0
+    bombers: 4
+  - goblins: 20
+    rockDudes: 4
+    mages: 3
+    mageBoss: 0
+    elfBoss: 0
+    bombers: 5
+  - goblins: 0
+    rockDudes: 0
+    mages: 0
+    mageBoss: 0
+    elfBoss: 1
+    bombers: 0
+--- !u!1001 &2400000230
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2400000212}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: e8eb4722adbede04c8501b06157c3aee, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e8eb4722adbede04c8501b06157c3aee, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e8eb4722adbede04c8501b06157c3aee, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e8eb4722adbede04c8501b06157c3aee, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e8eb4722adbede04c8501b06157c3aee, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e8eb4722adbede04c8501b06157c3aee, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e8eb4722adbede04c8501b06157c3aee, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e8eb4722adbede04c8501b06157c3aee, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e8eb4722adbede04c8501b06157c3aee, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e8eb4722adbede04c8501b06157c3aee, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e8eb4722adbede04c8501b06157c3aee, type: 3}
+      propertyPath: m_Name
+      value: Gatekeeper Stone Model
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e8eb4722adbede04c8501b06157c3aee, type: 3}
+--- !u!4 &2400000231 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e8eb4722adbede04c8501b06157c3aee, type: 3}
+  m_PrefabInstance: {fileID: 2400000230}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2400000311
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2400000312}
+  - component: {fileID: 2400000313}
+  - component: {fileID: 2400000314}
+  m_Layer: 0
+  m_Name: Wanderer Stone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2400000312
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2400000311}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.5, z: 0, w: 0.8660254}
+  m_LocalPosition: {x: -19.05, y: -101.15, z: -11}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2400000331}
+  m_Father: {fileID: 2400000002}
+  m_LocalEulerAnglesHint: {x: 0, y: 60, z: 0}
+--- !u!65 &2400000313
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2400000311}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.63, y: 7.8, z: 1.14}
+  m_Center: {x: 0, y: 3.9, z: 0}
+--- !u!114 &2400000314
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2400000311}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d4f2a6c1e3b4d5f9a7c0e2b4d6f8a41, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: Wanderer Stone
+  particleShader: {fileID: 4800000, guid: 0406db5a14f94604a8c57ccfbc9f3b46, type: 3}
+  goblinPrefab: {fileID: 1400000006, guid: da1b45e2ca7440ba92d5e2566e6ac4f9, type: 3}
+  rockDudePrefab: {fileID: 2200000006, guid: 8d4f2a6c1e3b4d5f9a7c0e2b4d6f8a33, type: 3}
+  magePrefab: {fileID: 2300000006, guid: 8d4f2a6c1e3b4d5f9a7c0e2b4d6f8a3b, type: 3}
+  waves:
+  - goblins: 24
+    rockDudes: 5
+    mages: 4
+    mageBoss: 0
+    elfBoss: 0
+    bombers: 6
+  - goblins: 28
+    rockDudes: 6
+    mages: 5
+    mageBoss: 0
+    elfBoss: 0
+    bombers: 8
+  - goblins: 0
+    rockDudes: 0
+    mages: 0
+    mageBoss: 1
+    elfBoss: 1
+    bombers: 0
+--- !u!1001 &2400000330
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2400000312}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 3728e11842ab4664badbad7cf0bfd361, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3728e11842ab4664badbad7cf0bfd361, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3728e11842ab4664badbad7cf0bfd361, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3728e11842ab4664badbad7cf0bfd361, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3728e11842ab4664badbad7cf0bfd361, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3728e11842ab4664badbad7cf0bfd361, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3728e11842ab4664badbad7cf0bfd361, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3728e11842ab4664badbad7cf0bfd361, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3728e11842ab4664badbad7cf0bfd361, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3728e11842ab4664badbad7cf0bfd361, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3728e11842ab4664badbad7cf0bfd361, type: 3}
+      propertyPath: m_Name
+      value: Wanderer Stone Model
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3728e11842ab4664badbad7cf0bfd361, type: 3}
+--- !u!4 &2400000331 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 3728e11842ab4664badbad7cf0bfd361, type: 3}
+  m_PrefabInstance: {fileID: 2400000330}
+  m_PrefabAsset: {fileID: 0}

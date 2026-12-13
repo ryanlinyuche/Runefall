@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>{{{ PRODUCT_NAME }}}</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <style>
+      html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #161a44; }
+      #game { position: fixed; inset: 0; background: #161a44; }
+      #unity-canvas { display: block; width: 100%; height: 100%; background: #161a44; outline: none; }
+      #loading { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 260px; text-align: center;
+                 font: bold 14px monospace; color: #fff3d6; letter-spacing: 2px; }
+      #bar { margin-top: 10px; height: 14px; border: 3px solid #fff3d6; background: #232a63; }
+      #bar-full { height: 100%; width: 0%; background: #f2b134; }
+      #fs-button { position: absolute; right: 10px; bottom: 10px; width: 38px; height: 38px; cursor: pointer; opacity: 0.55;
+                   background: url('TemplateData/fullscreen-button.png') center / contain no-repeat; }
+      #fs-button:hover { opacity: 1; }
+      #warning { position: absolute; left: 50%; top: 5%; transform: translateX(-50%); display: none; font: 14px sans-serif; }
+    </style>
+  </head>
+  <body>
+    <div id="game">
+      <canvas id="unity-canvas" tabindex="-1"></canvas>
+      <div id="loading">LOADING<div id="bar"><div id="bar-full"></div></div></div>
+      <div id="fs-button" title="Fullscreen"></div>
+      <div id="warning"></div>
+    </div>
+    <script>
+      var canvas = document.querySelector("#unity-canvas");
+      var game = document.querySelector("#game");
+
+      function unityShowBanner(msg, type) {
+        var w = document.querySelector("#warning");
+        var div = document.createElement("div");
+        div.innerHTML = msg;
+        div.style = "padding: 10px; background: " + (type == "error" ? "red" : "yellow");
+        w.appendChild(div);
+        w.style.display = "block";
+        if (type != "error") setTimeout(function () { w.removeChild(div); if (!w.children.length) w.style.display = "none"; }, 5000);
+      }
+
+      function toggleFullscreen() {
+        var el = document.documentElement;
+        if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+          if (el.requestFullscreen) el.requestFullscreen().catch(function () {});
+          else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+        } else {
+          if (document.exitFullscreen) document.exitFullscreen().catch(function () {});
+          else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+        }
+        canvas.focus();
+      }
+      document.querySelector("#fs-button").onclick = toggleFullscreen;
+      function syncButton() { document.querySelector("#fs-button").style.display = document.fullscreenElement ? "none" : "block"; }
+      document.addEventListener("fullscreenchange", syncButton);
+      document.addEventListener("webkitfullscreenchange", syncButton);
+
+      var buildUrl = "Build";
+      var config = {
+        arguments: [],
+        dataUrl: buildUrl + "/{{{ DATA_FILENAME }}}",
+        frameworkUrl: buildUrl + "/{{{ FRAMEWORK_FILENAME }}}",
+        codeUrl: buildUrl + "/{{{ CODE_FILENAME }}}",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+        productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+        productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+        showBanner: unityShowBanner,
+        devicePixelRatio: Math.min(window.devicePixelRatio || 1, 1.5),
+      };
+
+      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+        var meta = document.createElement("meta");
+        meta.name = "viewport";
+        meta.content = "width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes";
+        document.head.appendChild(meta);
+      }
+
+      var script = document.createElement("script");
+      script.src = buildUrl + "/{{{ LOADER_FILENAME }}}";
+      script.onload = function () {
+        createUnityInstance(canvas, config, function (progress) {
+          document.querySelector("#bar-full").style.width = 100 * progress + "%";
+        }).then(function () {
+          document.querySelector("#loading").style.display = "none";
+        }).catch(function (message) {
+          alert(message);
+        });
+      };
+      document.body.appendChild(script);
+    </script>
+  </body>
+</html>
